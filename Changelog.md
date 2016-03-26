@@ -2,6 +2,330 @@
 
 # _**Emotion AOSP Changelog**_
 
+====================
+     03-26-2016
+====================
+
+
+   * device/samsung/trlte-common/
+2643172 Revert "trlte-common: use cm gps hal"
+50f65b4 trlte-common: Update fingerprint strings
+
+   * frameworks/base/
+eb67261 SystemUI: attach a queue to media player notifications
+08effc0 Enable shader cache for applications that shared UID with multiple packages too
+
+   * packages/apps/AudioFX/
+6b8d526 Merge "audiofx: Add support for session callback API" into cm-13.0
+
+   * packages/apps/ROMControl/
+4095e47 ROMControl - Fix landscape mode
+2044634 ROMControl - Fix Gesture fc
+
+   * packages/apps/Settings/
+2f79045 Update rom control icon
+
+   * packages/apps/SetupWizard/
+4da02b0 SetupWizard: Update for themes api changes.
+
+   * packages/apps/Snap/
+ac95bcd Snap: Fall back to REVIEW intent before VIEW intent
+
+   * packages/apps/ThemeChooser/
+bc079ea ThemeChooser: Update for Theme api changes.
+
+   * packages/apps/Trebuchet/
+c8e0058 Ignore tap below scrubber in the app container padding area
+
+   * packages/providers/ThemesProvider/
+e7d94a6 ThemesProvider: Update for themes api changes.
+
+   * prebuilts/cmsdk/
+5a08d04 prebuilts/cmsdk: Update themes api text.
+
+   * vendor/cmsdk/
+34efc38 cmsdk: Mandate partner feature xml's for service implementation.
+b6b47f3 cmsdk: Mandate performance feature xml's for service implementation.
+ac5d213 cmsdk: Mandate themes feature xml's for service implementation.
+3969e33 cmsdk: Mandate telephony feature xml's for service implementation.
+7c11ef1 cmsdk: Mandate app suggest feature xml's for service implementation.
+43d79a0 cmsdk: Mandate profile feature xml's for service implementation.
+e40de59 cmsdk: Mandate cm sb feature xml's for service implementation.
+
+   * vendor/emotion/
+be30f26 fix derp
+81aede5 cm: Introduce partner feature xml.
+75b36b6 cm: Introduce performance feature xml.
+cea749d cm: Introduce telephony feature xml.
+ddfc218 cm: Introduce appsuggest feature xml.
+a60efd8 cm: Introduce profiles feature xml.
+2c03157 cm: Introduce statusbar feature xml.
+
+   * vendor/samsung/
+9149b11 trlte-common: update Samsung 6.0.1 adreno & drm proprietary * we use Samgsung MM blobs instead fo shamu. * revert all Shamu changes
+
+====================
+     03-25-2016
+====================
+
+
+   * device/samsung/trlte-common/
+730a703 proprietary-files: fix drm
+
+   * frameworks/base/
+9748df4 Themes: Fail theme install if common resources fail
+
+   * hardware/qcom/audio/default/
+9828fdc post_proc: Squash upstream changes
+
+   * hardware/qcom/media-caf/msm8974/
+1f27f2c Revert "mm-video-v4l2: vidc: venc: Update color conversion decision"
+b2df30f mm-video-v4l2: venc: Accept Venus color format in opaque mode
+d44cb37 mm-video-v4l2: vidc: venc: Update color conversion decision
+b564be7 mm-video-v4l2: vidc: venc: make color conversion independent of filledlen
+838db82 mm-video-vidc: change buffer index logic in EBD
+
+   * packages/apps/DeskClock/
+eecf224 Revert "Import translations. DO NOT MERGE"
+355e6c8 AlarmActivity: Fix NPE temporary by removing animations
+
+   * packages/apps/FMRadio/
+6cd7a60 FMRadio: Immediately mute AudioTrack once stopRender is called
+c2c2cbf FMRadio: Pause and stop AudioTrack before stopping
+4711f65 FMRadio: Run render thread at THREAD_PRIORITY_AUDIO
+
+   * packages/apps/ROMControl/
+f9416ae Update ROMControl icon
+22a4833 Update Emotroid logo
+
+   * packages/apps/Settings/
+b8f1b2e androidmanifest: Add embedded Kernel Adiutor and Color control
+
+   * packages/apps/Trebuchet/
+e812052 Trebuchet: Fix NPE while binding unavailable items
+
+   * packages/services/Telephony/
+fabf4da multi-sim: use getFirstPhoneForEmergencyCall()
+
+   * platform_manifest/
+6823835 track DeskClock
+
+   * system/core/
+8900527 libcutils: make sched_policy more robust
+
+   * vendor/cmsdk/
+66cd745 cmsdk: fix javadoc for performance profiles
+
+   * vendor/emotion/
+de1cd0e app: update kcal apk
+bb14f19 bootanimation: final bootanimation
+
+   * vendor/samsung/
+068b9cb drm: delete this lib
+df97e13 lib: fix drm issue
+
+====================
+     03-24-2016
+====================
+
+
+   * frameworks/av/
+9160868 audioflinger: clear mMixerBuffer if frame is not ready
+6a5c401 Avoid parsing CC SEI payload beyond buffer end
+6214cb4 CameraService: Fix cameraId type of onDeviceStatusChanged
+2367f48 MPEG4Extractor: cast media time to int64_t in order to avoid check on unsigned integer overflow.
+3a84ca7 Overflow fixes for amrwbenc
+a1544fa libcameraservice: Allow media server to disconnect camera even unlocked
+2c27227 Fix benign integer overflow conditions for VSYNC add and removal.
+377d8d6 Fix harmless unsigned overflow in recoverPTS
+81dfd33 Fix integer overflow in time conversion
+9fc9273 Prevent divide by zero in WAVExtractor
+042c755 OMXCodec: fix potential OOB read in parseHEVCCodecSpecificData
+e71590d Prevent integer underflows in ID3::Iterator
+f875ec7 Stagefright: Remove unused variables and files
+3332a35 h264dec: Use intptr_t when a pointer is treated as an integer
+821d4fc MPEG4Extractor: still more NULL dereference fixes
+c889052 Use errno correctly.
+10c3604 Fix 64-bit comparison
+0c3337d Revert "Fixed comparison on 64 bit system"
+5bed89b audio: Remove LEGACY_ALSA_AUDIO ifdefs from AudioPolicyManager.cpp
+
+   * frameworks/base/
+5ade99a SystemUI: Fix missing semi colon.
+b28e186 SystemUi: Show correct iconography for default left affordance settings.
+7f72d08 camera2 legacy: Allow HDR processing to take a while
+4f1cb85 fix derp
+9889f8e Add option to hide lockscreen alarm text & cleanup [1/2]
+bf891ba SystemUI: Hide system/notification when config changes on kg.
+c6d261b NetworkManagement : Add ability to restrict app data/wifi usage
+
+   * hardware/qcom/audio-caf/msm8996/
+28d166a audio: Extend platform parser to allow device name aliasing
+
+   * packages/apps/AudioFX/
+bf30e5b audiofx: Add support for session callback API
+
+   * packages/apps/ROMControl/
+0646c24 move Longpress power lockscreen torch
+df1d5b6 Add Emotroid logo
+cd27119 remove about fragment
+a049153 Add option to hide lockscreen alarm text [2/2]
+
+   * packages/apps/Settings/
+cdd5806 Improve data usage strings
+a4ca264 Settings: forward decrypt required on boot flag
+78e6bb5 Settings : Fix default privacy guard preference
+9791bbb Settings: Respect config_proximityCheckOnWakeEnabledByDefault
+f61722c Settings : Add per app internet/data control
+da95ccf Settings: fix BT switch enabling discoverable mode
+0b653a0 Settings: Update contributors cloud DB
+d1a4542 Improve protected apps string
+a0d9e74 Automatic translation import
+
+   * packages/services/Telecomm/
+02b1cb2 Telecomm: Don't get default phones outside of phone process.
+
+   * packages/services/Telephony/
+26f9c48 PhoneToggler: fix setting sub for single sim
+8d5db39 Automatic translation import
+
+====================
+     03-23-2016
+====================
+
+
+   * device/samsung/trlte-common/
+9ae36eb trlte-common: remove deprecated egl.cfg
+6e4ece9 trlte-common: Device specific graphic for fingerprint enrollment
+033e369 trlte-common: Fix for remove finger BUG
+d274bbc trlte-common: denoise in Snap by default
+
+   * device/samsung/trltexx/
+cd3aedd Update fingerprint (niv71)
+
+   * frameworks/base/
+3ec7ad4 [1/4] Pass call extras to addcall
+
+   * hardware/qcom/audio-caf/msm8916/
+df326e3 audio: msm8916: Squashed audio amp commits
+
+   * hardware/qcom/fm/
+b1bfaea Reset FM audio settings on off.
+
+   * hardware/qcom/media-caf/msm8974/
+f542f45 mm-video-vidc: Handle ETB with EOS for NV12 ENCODEABLE format
+
+   * hardware/samsung/
+a6d5bd7 Move Advanced Display so exynos5/7 can use it
+
+   * kernel/samsung/trlte/
+e05a97e pipe: iovec: Fix memory corruption when retrying atomic copy as non-atomic
+
+   * packages/apps/Dialer/
+4271c5b update addCall to account for extra paramter
+
+   * packages/apps/Messaging/
+252ac72 Change lookup request's origin to INCOMING_SMS
+
+   * packages/apps/Settings/
+28da6d8 Add kcal to display
+0503165 Fix APN settings
+
+   * packages/providers/ContactsProvider/
+e5d4dc7 update addCall to account for extra paramter
+
+   * packages/services/Telecomm/
+971508d Telecomm: Verify foreGroundCallId is numeric when looking up id for ringtone.
+934d29b [2/4] Pass call extras to addcall
+
+   * vendor/emotion/
+8b23d59 Emotify bootanimation
+1fa9c28 vendor: use prebuilt Savoca-kcal
+341255a Revert "vendor: use prebuilt AdvancedDisplay"
+976a1d2 vendor: update supersu to RC v2.70
+50c5b95 vendor: update live su policy
+a4df4be vendor: use prebuilt AdvancedDisplay
+
+====================
+     03-22-2016
+====================
+
+
+   * build/
+0c4a648 roomservice: Only consider device repos for device dependencies
+
+   * device/qcom/sepolicy/
+96726c0 qcom - track vendor/emotion sepolicy
+
+   * device/samsung/qcom-common/
+89b32ec doze: Use new mechanism to include tiles into settings dashboard.
+
+   * frameworks/base/
+ee9c2d2 SystemUI: improve battery saver tile
+03c9a0f Compile app theme in background
+fcfa34a Accept underscore and tilde in web URLs.
+431a38d Automatic translation import
+
+   * hardware/qcom/fm/
+aae515a Add two new callbacks for FM start/stop.
+7ea733e Restore default wired headset on FM power off
+525a5c6 Update mute API usage to fix pops and consistency
+4df923a Need to update UI in onResume though fmservice not bound
+1fb70c3 Do not disable FM receiver on Music Service commands
+9106d4e Disable/enable radio on factory reset
+ef247c4 Request for audio focus on activity resume
+8f2d9e0 Check for audio focus before enabling audio path
+e48b2e6 Stop recording only if its storage is unmounted
+daaa11b Change value of mSpeakerPhoneOn when BT becomes on or off
+6706ef9 Reset notch filter only if it is set.
+10d0ec6 FM: Fix ANR due to incorrect error handling in stopRecording
+97cca41 FM: stop AudioTrack before switching output device
+d7dd054 Change FM off button to release media and audio resources.
+a8ad0bd fmapp2: de-select A2DP audio route on A2DP disconnection.
+63e7e75 fmapp2: Allow switching between wired and Bluetooth headset
+40a5d4b FM: Regional requirement for FM
+bd28479 Revert "FMRecorder : Save to a private temporary file while recording"
+28adb84 FM: update fm app to use device loopback
+
+   * hardware/samsung/
+cc48856 exynos4: squash opensource libUMP
+9b5063f exynos4: commonize AdvancedDisplay [1/3]
+
+   * packages/apps/Contacts/
+9791b63 Fix NPE in Contact Card
+
+   * packages/apps/ContactsCommon/
+765b782 LookupProviderImpl : add synchronization around ProviderInfo
+a8419cc Add RequestOrigin to LookupRequest
+c5ab573 Extend LookupProvider api to add an unique identifer
+
+   * packages/apps/Dialer/
+fae80bf Fix crash in call log.
+
+   * packages/apps/Eleven/
+14ad1d7 Merge "Fix some scaling issues with non-square album art." into cm-13.0
+
+   * packages/apps/Messaging/
+fed2b36 Fix menu item highlight color.
+
+   * packages/apps/Settings/
+4050aea rom control: change icon
+
+   * packages/apps/SetupWizard/
+0410f84 SetupWizard: Fix regression on GMS account setup skip.
+d114a09 SetupWizard: Conditionally supress d2d on lack of nfc.
+
+   * packages/apps/Trebuchet/
+27f915d Fix metric reporting for remote folder
+
+   * vendor/cmsdk/
+5420a66 Themes: Check theme api level in onBootPhase
+cdb6db4 Automatic translation import
+e73b185 Fix derp
+
+   * vendor/emotion/
+3ccf21c Modify method how to get device dependencies and create roomservice.xml Credit to PAC-ROM Project
+d6750e2 Revert "Bring back Exchange2"
 
 ====================
      02-26-2016
