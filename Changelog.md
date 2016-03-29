@@ -3,6 +3,329 @@
 # _**Emotion AOSP Changelog**_
 
 ====================
+     03-29-2016
+====================
+
+
+   * frameworks/base/
+136c275 SystemUI: improve tile vertical padding
+83abfcb SystemUI: set number of QS rows (1/2)
+0779c05 Set number of tile columns [1/2]
+aa14dbb Option to show four tiles per row This also reduces the size of the ripple when using 4 tiles per row
+342b2a5 SystemUI: remove deleted broadcast receiver
+ef304aa Revert "base: AOKP start up strings"
+
+   * frameworks/opt/telephony/
+76a36c4 telephony: Add oldril feature setPrefNwTypeOnUnsolConnected.
+369603a Revert "Fix the invalid number when the one on the other side hangs up"
+
+   * hardware/samsung/
+5608dcb libril: Remove RIL_REQUEST_DIAL_EMERGENCY
+d82d1d6 ril: fix libril if we don't overwrite the header in our device tree
+c694ff0 libril: Move vendor commands header
+
+   * packages/apps/DeskClock/
+3be951a Wrap some view id lookups that layers could break
+84ec21f Revert "AlarmActivity: Fix NPE temporary by removing animations"
+e23d170 Automatic translation import
+
+   * packages/apps/InCallUI/
+e4aa161 Automatic translation import
+78944e2 Automatic translation import
+
+   * packages/apps/ROMControl/
+f990666 fix compile error
+2f747a7 values: update Spanish translation
+4aef30a AE: set number of QS rows (2/2) PS2: change strings back
+08ff0d7 Set number of tile columns [2/2]
+
+   * packages/apps/Settings/
+043f4b4 Settings: Fix one-time vibration intensity restore
+ce98bca Settings: Fix selinux and Setupwizard OnBoot, crash on first boot
+
+   * packages/apps/Snap/
+6058c38 Fix histogram not being hidden after disabling it.
+6611f21 Beautify and optimize histogram view.
+
+   * packages/inputmethods/LatinIME/
+4ca397b Fixing layouts and adding 5th row to QWERTZ.
+8c5a61b Add 5th number row to keyboard.
+
+   * packages/services/Telephony/
+046fb1c Automatic translation import
+
+   * vendor/emotion/
+ef86cdb Prebuilt: Delete mgerrit * we don't use it
+cabc47d Prebuilt: Add AdAway * AdAway-release_Build-Mar.11.2016.apk
+fbb830d Kernel Adiutor: update
+72f0d4a cmsdk_common: Move ro.cm.display.version to its place
+3f94fda Common: Don't build CyanogenSetupWizard
+021aabd Prebuilt: Savoka-kcal is presigned
+ceec377 cmsdk_common.mk: cm is the author
+
+====================
+     03-28-2016
+====================
+
+
+   * cts/
+90ea1ef Merge "DO NOT MERGE: Increase AdoptableHostTest timeout." into marshmallow-cts-release
+34bb9fd DO NOT MERGE: Increase AdoptableHostTest timeout.
+664155a Merge "Temporarily disable com.android.cts.cpptools.RunAsHostTest#testRunAs" into marshmallow-cts-release
+bb9317a Temporarily disable com.android.cts.cpptools.RunAsHostTest#testRunAs
+1205c12 Merge "Fix issues in SensorBatchingTests" into marshmallow-cts-release
+9ac7d3e Fix issues in SensorBatchingTests
+f6672c0 Merge "DO NOT MERGE ANYWHERE: Bumping CTS 6.0 to R5" into marshmallow-cts-release
+a6d2f6b DO NOT MERGE ANYWHERE: Bumping CTS 6.0 to R5
+
+   * device/qcom/common/
+41b58e4 power: Encode optimization
+5436ef0 power: Modify camera encode/preview hint
+032f125 power: Enable camera preview hint in powerhal
+1915eb6 power: Add and update resources for encode powerHAL
+c798dcf power: Introduce 8996 specific handling
+cd39e2e init: Add MSM-specific init extension library for msm8996
+
+   * device/samsung/qcom-common/
+092b370 Automatic translation import
+
+   * device/samsung/trlte-common/
+484f63d Added Missing Camera Lib
+4461f31 trlte-common: Fingerprint - Add quotation marks missing
+
+   * frameworks/base/
+e17d111 pm: Don't call into AppSuggestManager before service available.
+4fa1ebd Don't block wake locks for required always-on system apps
+18d83ff Frameworks AppOps: Enable MODE_IGNORED for OP_WAKE_LOCK
+82bb185 SystemUI: stop hiding hotspot & color inversion tiles
+2067b54 Automatic translation import
+2829197 JobScheduler: handle connectivity action in bg looper
+ef6e1cf Correctly init code cache path for RS
+302de80 Make BluetoothManagerCallback oneway to prevent waiting on response
+dec7833 NullPointerException when starting VoiceInteractionManagerService
+
+   * hardware/qcom/fm/
+7f9e252 Automatic translation import
+
+   * hardware/samsung/
+812f99c Automatic translation import
+
+   * packages/apps/AudioFX/
+f2e65d6 Automatic translation import
+
+   * packages/apps/BasicSmsReceiver/
+dcf25e2 Automatic translation import
+
+   * packages/apps/Bluetooth/
+d7199f6 Automatic translation import
+
+   * packages/apps/BluetoothExt/
+835ae50 hiddTestApp: disable from launcher
+8c812f6 Automatic translation import
+
+   * packages/apps/Browser/
+6cbb497 Automatic translation import
+
+   * packages/apps/CMFileManager/
+ef48c44 Automatic translation import
+
+   * packages/apps/CMWallpapers/
+01dbbfe Automatic translation import
+
+   * packages/apps/Calendar/
+0f26215 Automatic translation import
+
+   * packages/apps/Camera2/
+09b03eb Automatic translation import
+
+   * packages/apps/CellBroadcastReceiver/
+d08c6e7 Automatic translation import
+
+   * packages/apps/CertInstaller/
+8963303 Automatic translation import
+
+   * packages/apps/Contacts/
+1b9de1a Automatic translation import
+
+   * packages/apps/ContactsCommon/
+0d14760 Automatic translation import
+
+   * packages/apps/Dialer/
+fae4e43 Automatic translation import
+
+   * packages/apps/Eleven/
+2c9da4a Automatic translation import
+
+   * packages/apps/Email/
+bab9090 Automatic translation import
+
+   * packages/apps/ExactCalculator/
+0811be0 Automatic translation import
+
+   * packages/apps/Exchange/
+899a3a2 Automatic translation import
+
+   * packages/apps/FMRadio/
+91b8bae Automatic translation import
+
+   * packages/apps/Gallery2/
+2bca058 Automatic translation import
+
+   * packages/apps/HTMLViewer/
+324672f Automatic translation import
+
+   * packages/apps/KeyChain/
+6c5a184 Automatic translation import
+
+   * packages/apps/LockClock/
+475447a Automatic translation import
+
+   * packages/apps/ManagedProvisioning/
+3af74ba Automatic translation import
+
+   * packages/apps/Messaging/
+0132f00 Messaging: Fix file mode
+503af9b Automatic translation import
+a831659 Messaging App is crashing when storage  memory is full
+
+   * packages/apps/Nfc/
+474bd34 Automatic translation import
+
+   * packages/apps/PackageInstaller/
+4dae9f3 Automatic translation import
+
+   * packages/apps/PhoneCommon/
+8967f2f Automatic translation import
+
+   * packages/apps/Profiles/
+615f4c8 Automatic translation import
+
+   * packages/apps/Screencast/
+ff5ff1c Automatic translation import
+
+   * packages/apps/Settings/
+3fe6d24 Fix systemUI restart command
+890d994 Settings: reflect/inform user of disabled wakelock appop
+2165cd6 Automatic translation import
+
+   * packages/apps/SetupWizard/
+f9fe68c Automatic translation import
+
+   * packages/apps/Snap/
+bf93e1b Automatic translation import
+98a1a3c Protect against multiple shutter callbacks per frame in longshot mode.
+d525fe3 Re-enable processing of drawable state.
+
+   * packages/apps/SoundRecorder/
+6042d6c Automatic translation import
+
+   * packages/apps/Stk/
+bf57068 Automatic translation import
+
+   * packages/apps/Tag/
+cc441c8 Automatic translation import
+
+   * packages/apps/Terminal/
+cf0ce29 Automatic translation import
+
+   * packages/apps/ThemeChooser/
+007e5b1 Automatic translation import
+
+   * packages/apps/Trebuchet/
+fd94d2f Automatic translation import
+
+   * packages/apps/TvSettings/
+b9dda27 Automatic translation import
+
+   * packages/apps/UnifiedEmail/
+3ae2975 Automatic translation import
+
+   * packages/inputmethods/LatinIME/
+2608af8 Automatic translation import
+
+   * packages/providers/BookmarkProvider/
+bffe7bd Automatic translation import
+
+   * packages/providers/CalendarProvider/
+1d0a091 Automatic translation import
+
+   * packages/providers/CallLogProvider/
+0cbcc78 Automatic translation import
+
+   * packages/providers/ContactsProvider/
+8259514 Automatic translation import
+
+   * packages/providers/DownloadProvider/
+ed04a8a Automatic translation import
+
+   * packages/providers/MediaProvider/
+17f0028 Automatic translation import
+
+   * packages/providers/TelephonyProvider/
+ea5a496 Automatic translation import
+
+   * packages/providers/ThemesProvider/
+e981c2b Automatic translation import
+
+   * packages/providers/UserDictionaryProvider/
+274e2e5 Automatic translation import
+
+   * packages/screensavers/Basic/
+d06b108 Automatic translation import
+
+   * packages/screensavers/PhotoTable/
+8b474fb Automatic translation import
+
+   * packages/services/Mms/
+0bc7241 Automatic translation import
+
+   * packages/services/Telecomm/
+51a5dd8 Automatic translation import
+
+   * packages/wallpapers/Basic/
+1fab5d5 Automatic translation import
+
+   * packages/wallpapers/Galaxy4/
+7da1e29 Automatic translation import
+
+   * packages/wallpapers/LivePicker/
+489e1c1 Automatic translation import
+
+   * packages/wallpapers/MagicSmoke/
+fd64cf9 Automatic translation import
+
+   * packages/wallpapers/PhaseBeam/
+90de936 Automatic translation import
+
+   * packages/wallpapers/PhotoPhase/
+2bc3ccb Automatic translation import
+
+   * platform_manifest/
+eddf0c0 track chromium-webview
+
+   * vendor/cmsdk/
+acaffd1 cmsdk: Add hidden interface for getService on AppSuggestManager.
+399dab9 Automatic translation import
+3fbaeab Fix: "cmsdk: Mandate partner feature xml's for service implementation."
+
+   * vendor/emotion/
+ebf3fc4 Use correct path
+a9dc3d3 vendor/emotion - Fix a path
+
+====================
+     03-27-2016
+====================
+
+
+   * kernel/samsung/trlte/
+b931b41 Merge pull request #1 from Senthil360/cm-13.0
+7ce7ebb Update cpufreq_conservativex.c
+
+   * vendor/samsung/
+094257b Revert "trlte-common: update Samsung 6.0.1 adreno & drm proprietary"
+
+
+====================
      03-26-2016
 ====================
 
