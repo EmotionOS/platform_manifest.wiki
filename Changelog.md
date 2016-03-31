@@ -2,18 +2,108 @@
 
 # _**Emotion AOSP Changelog**_
 
+
 ====================
-     03-29-2016
+     03-31-2016
 ====================
 
+
+   * device/samsung/trlte-common/
+dfa6648 trlte-common: Allow Snap to use mediaserver
+efacf76 trlte-common: update overlay for snap camera
+e28dc33 init.qcom.rc: clean up
 
    * frameworks/base/
+24304fd SystemUI: HeadsUp whitelists (2/3)
+b43652d SystemUI: HeadsUp blacklists (2/3)
+d0b832b LiveLockScreenController: Fix derp
+3544fe3 Make task manager button themeable
+a8daa9a Add emergency calls only string
+916cddb Update task manager icon
+7d73dd9 Improve expanded header icon padding
+21f138b Fix Task manager icon layout and get rid of QS emergency calls only text
+4da099d LLS: Add LiveLockScreenController
+e73c8bc Fix incorrect behavior for statusbar and quicksettings panel
+b901181 set default journal mode to TRUNCATE, not PERSIST
+faee6e7 Fix ownership for files/folders created by ExternalStorageProvider on ext4/f2fs
+288ef38 HeadsUp: add timeout option (1/2)
+
+   * frameworks/opt/telephony/
+53f6b4c Fix LTE attach issue due to wrong initial attach profile.
+
+   * packages/apps/Bluetooth/
+8c5b9fe Merge branch 'LA.BF.1.1.3_rb1.11' of git://codeaurora.org/platform/packages/apps/Bluetooth into cm-13.0
+
+   * packages/apps/BluetoothExt/
+9292fb9 Merge branch 'LA.BF.1.1.3_rb1.11' of git://codeaurora.org/platform/vendor/qcom-opensource/bluetooth into cm-13.0
+
+   * packages/apps/CMFileManager/
+de3fb3d Default file manager fails to search files with Russian file name
+
+   * packages/apps/FMRadio/
+f9e74ef Fix force close when Google Play Music is not installed
+
+   * packages/apps/Settings/
+1a41218 LLS: Add LiveLockScreenSettings to ENTRY_FRAGMENTS
+ae3b6da Settings: implicitly link to lls settings
+1cc73e5 HeadsUp: add timeout option (2/2)
+63c5f6b Settings: HeadsUp whitelists (3/3)
+3c888b1 Settings: HeadsUp blacklists (3/3)
+
+   * packages/inputmethods/LatinIME/
+3b29d2a LatinIME: Disable Hungarian spell checking
+4901deb LatinIME: Add Bulgarian, Georgian and Ukrainian wordlists
+
+   * packages/services/LiveLockScreenService/
+191efc4 LLS: Add live lock screen service [2/4]
+
+   * packages/services/Telephony/
+59da08a Phone: Sprint MWI Quirk: Phantom message wait indicator workaround
+
+   * platform_manifest/
+e669f2d This is Emotroid
+ce1ddf1 LLS: Add live lock screen service [4/4]
+
+   * prebuilts/cmsdk/
+3094da8 prebuilts/cmsdk: Update release api text for LL.
+
+   * system/bt/
+ef16766 Merge branch 'LA.BF.1.1.3_rb1.11' of git://codeaurora.org/platform/system/bt into cm-13.0
+
+   * system/core/
+95e51ce sched_policy: zero proc_name buffer before populating
+
+   * vendor/cmsdk/
+1a1df2a LLS: add type
+30521c0 cmsdk: add live lock screen settings action intent
+fb38678 LLS: Add live lock screen service [1/4]
+2e09be3 CMSettings: HeadsUp whitelists (1/3)
+351e20f CMSettings: HeadsUp blacklists (1/3)
+
+   * vendor/emotion/
+7be6f89 LLS: Add live lock screen service [3/4]
+7711a3a LatinIME: Refresh remaining dictionaries
+380b3c1 vendor: update sepolicy
+95a0707 vendor: sepolicy for kcal
+5b76328 sepolicy: fix two new denials
+1f8f00e vendor: update changelog
+
+====================
+     03-30-2016
+====================
+
+
+   * cts/
+cbaad06 Merge "Any charging device will stay awake during CTS" into marshmallow-cts-release
+3e4e12c Any charging device will stay awake during CTS
+
+   * frameworks/base/
+b408c80 Fix NullPointerException
+64686b8 Fix headsup notification setting (peeking) resetting on reboot
 136c275 SystemUI: improve tile vertical padding
 83abfcb SystemUI: set number of QS rows (1/2)
 0779c05 Set number of tile columns [1/2]
 aa14dbb Option to show four tiles per row This also reduces the size of the ripple when using 4 tiles per row
-342b2a5 SystemUI: remove deleted broadcast receiver
-ef304aa Revert "base: AOKP start up strings"
 
    * frameworks/opt/telephony/
 76a36c4 telephony: Add oldril feature setPrefNwTypeOnUnsolConnected.
@@ -21,8 +111,9 @@ ef304aa Revert "base: AOKP start up strings"
 
    * hardware/samsung/
 5608dcb libril: Remove RIL_REQUEST_DIAL_EMERGENCY
-d82d1d6 ril: fix libril if we don't overwrite the header in our device tree
-c694ff0 libril: Move vendor commands header
+
+   * kernel/samsung/trlte/
+9069d91 Merge pull request #3 from Senthil360/patch-2
 
    * packages/apps/DeskClock/
 3be951a Wrap some view id lookups that layers could break
@@ -34,14 +125,11 @@ e4aa161 Automatic translation import
 78944e2 Automatic translation import
 
    * packages/apps/ROMControl/
-f990666 fix compile error
+4d0970d Tiles: change text by numbers
+4867f8b NotificationsDrawerFragment: fix compile error
 2f747a7 values: update Spanish translation
 4aef30a AE: set number of QS rows (2/2) PS2: change strings back
 08ff0d7 Set number of tile columns [2/2]
-
-   * packages/apps/Settings/
-043f4b4 Settings: Fix one-time vibration intensity restore
-ce98bca Settings: Fix selinux and Setupwizard OnBoot, crash on first boot
 
    * packages/apps/Snap/
 6058c38 Fix histogram not being hidden after disabling it.
@@ -55,9 +143,73 @@ ce98bca Settings: Fix selinux and Setupwizard OnBoot, crash on first boot
 046fb1c Automatic translation import
 
    * vendor/emotion/
+08e6d18 vendor: don't copy cm sdk version to build.prop
 ef86cdb Prebuilt: Delete mgerrit * we don't use it
 cabc47d Prebuilt: Add AdAway * AdAway-release_Build-Mar.11.2016.apk
 fbb830d Kernel Adiutor: update
+
+====================
+     03-29-2016
+====================
+
+
+   * cts/
+90ea1ef Merge "DO NOT MERGE: Increase AdoptableHostTest timeout." into marshmallow-cts-release
+34bb9fd DO NOT MERGE: Increase AdoptableHostTest timeout.
+
+   * device/qcom/common/
+41b58e4 power: Encode optimization
+5436ef0 power: Modify camera encode/preview hint
+032f125 power: Enable camera preview hint in powerhal
+1915eb6 power: Add and update resources for encode powerHAL
+c798dcf power: Introduce 8996 specific handling
+cd39e2e init: Add MSM-specific init extension library for msm8996
+
+   * frameworks/base/
+342b2a5 SystemUI: remove deleted broadcast receiver
+ef304aa Revert "base: AOKP start up strings"
+e17d111 pm: Don't call into AppSuggestManager before service available.
+4fa1ebd Don't block wake locks for required always-on system apps
+18d83ff Frameworks AppOps: Enable MODE_IGNORED for OP_WAKE_LOCK
+82bb185 SystemUI: stop hiding hotspot & color inversion tiles
+2067b54 Automatic translation import
+
+   * hardware/samsung/
+d82d1d6 ril: fix libril if we don't overwrite the header in our device tree
+c694ff0 libril: Move vendor commands header
+
+   * kernel/samsung/trlte/
+816608f Update deadline-iosched.c
+
+   * packages/apps/BluetoothExt/
+835ae50 hiddTestApp: disable from launcher
+
+   * packages/apps/Messaging/
+0132f00 Messaging: Fix file mode
+503af9b Automatic translation import
+a831659 Messaging App is crashing when storage  memory is full
+
+   * packages/apps/Settings/
+043f4b4 Settings: Fix one-time vibration intensity restore
+ce98bca Settings: Fix selinux and Setupwizard OnBoot, crash on first boot
+3fe6d24 Fix systemUI restart command
+890d994 Settings: reflect/inform user of disabled wakelock appop
+2165cd6 Automatic translation import
+
+   * packages/apps/Snap/
+bf93e1b Automatic translation import
+98a1a3c Protect against multiple shutter callbacks per frame in longshot mode.
+d525fe3 Re-enable processing of drawable state.
+
+   * packages/providers/DownloadProvider/
+ed04a8a Automatic translation import
+
+   * vendor/cmsdk/
+acaffd1 cmsdk: Add hidden interface for getService on AppSuggestManager.
+399dab9 Automatic translation import
+3fbaeab Fix: "cmsdk: Mandate partner feature xml's for service implementation."
+
+   * vendor/emotion/
 72f0d4a cmsdk_common: Move ro.cm.display.version to its place
 3f94fda Common: Don't build CyanogenSetupWizard
 021aabd Prebuilt: Savoka-kcal is presigned
