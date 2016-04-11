@@ -2,6 +2,1197 @@
 
 # _**Emotion AOSP Changelog**_
 
+====================
+     04-10-2016
+====================
+
+
+   * device/samsung/trlte-common/
+98f522d overlay: fix incall issue
+9f93d11 dependencies: change kernel branch
+
+   * frameworks/av/
+407556b audiopolicy: Be a little smarter with auto-attach
+
+   * frameworks/base/
+c2dad66 media: Add flags, channelMask, and UID to audio session callbacks
+0b9e417 SysUI: Add event logs for live lock screen interactions
+b2fae1f Lockscreen target fixes
+
+   * frameworks/opt/telephony/
+36b81bc Convert multi_rat_capable property into an old RIL feature.
+
+   * kernel/samsung/trlte/
+f99e08e Revert "TouchBoost: Fix GCC5 Compile"
+5046086 defconfig: change kernel name
+acd8391 defconfig: add SPR variant
+
+   * packages/apps/InCallUI/
+64599fd Port VoLTE support from InCallUINext to InCallUI
+a12dc92 Temporarily revert DeepLink
+c6088c2 Add RequestOrigin to ContactInfoCache
+d416900 Add additional content to call Notifications
+c2e408c Ensure presence of a valid Call in LookupProvider callback
+c2d46a8 Implement ability to add incoming call to Blacklist within Glow ring
+133698f Adjust end call fab relative to invite snackbar
+54a758f Resolves a few issues related to call buttons:  The DeepLink slot will now update after sending a link to be handled. onResume() will now start a new query.  This gives the handling application an opportunity to trigger a "view" action instead of receiving the content as if it were new.
+7fa8613 Only get our enabled call methods
+6a52077 Add LookupProvider to ContactInfoCache
+2eecb5f Resolves a NPE when the UI isn't available at the time of the callback ticket NOTES-16
+279180b Tints the DeepLink icons loaded into the callbuttonfragment to keep the look and feel consistent
+57e49d9 Fix incall button ordering
+363b6ed DeepLink Refactors for CallButtonPresenter and CallButtonFragment
+479ed69 DeepLink integration phase 1
+f39875c Use CallMethodHelper for plugin info
+eef6bb0 InCallAPI Handover M-bringup
+
+   * platform_manifest/
+f58e417 devices: change kernel default branch
+
+   * vendor/cmsdk/
+c6b8ac4 Fix nomenclature for RequestInfo types [1/2]
+0dae54c Refactor WeatherInfo class
+0c86b63 Add state member to WeatherLocation class
+e7a7428 LLS: Fix (possible) NPE
+
+   * vendor/emotion/
+fa1a22a Update ambientsdk version 1.5.2
+1d656ba kernel: change remote name
+d5ad144 dependencies: change kernel branch to mm
+
+====================
+     04-09-2016
+====================
+
+
+   * hardware/qcom/audio-caf/msm8974/
+844647b hal: Add support for AUDIO_DEVICE_OUT_LINE
+
+   * hardware/qcom/bt-caf/
+dec5d09 Merge branch 'LA.BF.1.1.3_rb1.12' of git://codeaurora.org/platform/hardware/qcom/bt into cm-13.0
+
+   * kernel/samsung/trlte/
+cff2b40 drivers/motor: temporarily back to the old vibrator motor
+
+   * packages/apps/AudioFX/
+846d5ed audiofx: Add support for line-out path
+e4e3997 audiofx: Don't link with android-visualizer
+c227786 audiofx-oss: Use new callback API
+
+   * packages/apps/Bluetooth/
+efb1d74 Merge branch 'LA.BF.1.1.3_rb1.12' of git://codeaurora.org/platform/packages/apps/Bluetooth into cm-13.0
+
+   * packages/apps/Contacts/
+5201b4b Add null object check
+7de12b0 Add 'ims-common' build dependency
+
+   * packages/apps/ContactsCommon/
+0a27115 Really change the ambient version
+9d3da7d Change ambient version
+
+   * packages/apps/Dialer/
+0a5abcd Fix rebase errors
+795f46c Port VoLTE support from DialerNext into AOSP Dialer
+153585f Add new method for getting hinttext
+90ae36a Call Log - fix issues with expanded call log options
+c9aa85c Only clear dialpad on success
+9c490ff Check for phone permissions before gathering call history
+d1684bf Metrics: Fix some bugs found by testing
+dc65a3c Fix 'turn on phone permissions' hint
+56d8996 Remove FAB hiding and showing
+baf30ce Update search drawable when dialpad is hidden
+61583e1 Fix expanded call options for InCallApi provider
+d8f7228 Add Metrics for Dialer call origins and incall items
+aff8cf3 Update roaming text
+2902377 Add Wifi Call nudge
+7ae75d5 Temporarily revert DeepLink
+b338120 Add RequestOrigin to ContactInfoHelper
+86f1f7b Add metrics for logging a successful LookupProvider response
+6a89808 Utilize status codes on LookupResponse
+36df0be Add BlockContactActivity to the manifest
+3eb91f5 Bring coachmark up to spec
+94ea6cc Use CALL_ACTION instead of InCallAPI for emergency calls
+58f0d08 Construct encoded lookup uris for Lookup responses
+d9623d5 Modify BlockContactPresenter
+fae836f [2/2] MultiSIM: Call using specified SIM
+c0553ca Refactor Blacklist and Contact Blocking
+666fc39 Wi-fi help text does not show first time when SIM is selected
+93f9bb5 Use BrandIcon instead of BadgeIcon
+3d05339 InCall plugin search shortcut text fix
+625ad12 Only show enabled CallMethods
+80cc555 Move adapter updating into updateCallCreditInfo
+bcbe31f Create new drawable before we scale
+86d7d78 Fix crash where overflow does not exist
+dde67a8 Fix coachmark rotation and text size
+cd91ec8 Add null check to query string
+cf41dae Add back missing icon in portrait mode
+8803300 Fix text in call log to match specs
+848c314 Show credit banner if supported in dialpad and search ui
+ee66a85 getCurrentCallMethod if it is currently null
+4326931 Port coachmark to DialerNow
+c0b01af Remove sign_in_credit_banner_text, this should live in PhoneCommon
+21ce88f Fix CallMethodHelper change
+4d9d892 Use correct placeCall method
+4dfef33 Fix InCall plugin user lookup
+1ac2c1d Finally fix our search to behave as expected
+3ac55cf Fix race with credit listener removal
+cd9060a Fix NPE rotation issue
+a0cae1a [1/2] Use UICommon simple SnackBar
+669a60e Fix refreshing if data is already available
+69dfa2b Properly size icon for provider quickaction
+83efea2 Start using android support design from frameworks
+f803f18 Move pause/resume logic from regular search to main fragment
+d96febd Decouple getAllCallMethods from refreshing
+fbe23b1 Hide t9 dialpad overflow menu when incall plugin selected
+24e0a61 [2/2] fix spinner/hint issues
+8bb7a41 [1/2] Update credits banner style
+88b1d19 Fix fab position when not in searchUI
+c2ec82f Fix CallLogDetails for InCall Plugins
+e2c76a9 DialerDatabaseHelper: Don't update last updated time on execute
+9ec8fdd Fixes a misalignment between the DeepLink icon in Call History.
+cff1831 Refine criteria that triggers LookupProvider search
+aed3d6c Fix block status refresh issue in call log entries
+f5e6962 Amend contact blocking UI
+ee37b4b Fix roaming hint text
+b653e06 Add null check to text listener
+04e24ee Refactors the CallLog code to follow proper design patterns, fixes a number of bugs related to callback mechanisms.
+0f8ff3f Consolidate global credits bar
+73d13e9 Force PSTN from quickactions
+fd4ce2b fix import
+c28a908 Fix mimetype query
+ccb0ea8 Fix multiple issues with regular search credits bar
+19a3ef0 InCall: update CreditBarHelper imports
+e7fcd23 Add Credits Bar in Regular search
+f788030 Fix multiple search issues
+a90a86a Fix layout issues with hint texts
+3de0820 Uses the new alreadyHasContent boolean to determine whether to show icons
+e54c2e0 Add LookupProvider to the call log
+2cd23bd DeepLink refactors and bug fixes.
+a5a41ae Fix a two issues with DialerDatabase
+718852f Fix derp in labeling that breaks messaging
+e917f5c (1/2) T9 fixes and quickactions
+ffdc00e Hide 'send message' in call log for providers
+5c56a65 Add CallerInfoProvider options in Settings
+acb0f2e Hide block calls for providers
+102468f Dialer DeepLink Integration Phase 1
+4db74d3 Fix crashes from permissions errors
+2b383db Fix ANR when no providers are available
+584557f Fix PSTN calls from search
+16af95a Remove extra callMethodListener update
+3da7a2e Fix rebase issue
+0cc800d Fix CallDetails Activity from calllog
+4d037cb Fix credits and cut down on extra work
+9155ee2 Update spinners to reflect plugin enabled status
+3f2d727 Pass mimetype to adapter for regular search
+4111e1a Fix potential crash with dialpad not being attached
+0b9b934 Fix Dialer crash when selecting call details
+02d09b2 Don't try to show InCall Plugin based hints if no plugins are available
+260d8d9 [2/2] Use provider string instead of user name
+737c3ac Add null check to emptyview setup
+79d8b33 Fix hint text logic to be correct
+2386114 Create spinner in search and port auth credits bar
+7038fa4 Fix attribution badge bug
+5b3defa (2/2) Call Lookup: Update call log handler to process usernames
+d4e023a Bring click code out of common
+c267285 Fix hint text in landscape
+84522fd Update SIM's when necessary
+32c77e3 InCall: Port Authentication and CallCredit Listeners
+933af05 Show Emergency Call action in method spinner
+b0e4394 InCall: port nudges and fix plugin settings
+8312e55 Cleanup and Spinner update fix
+bed499a Fix speeddial rotate issue
+89368cb Initial T9 search bringup
+07defe6 Incorporate namespace changes for PluginStatus
+5955744 Libraries needed for InCallUI
+b9516de Fix a number of issues
+3fca833 Move CallMethod items to PhoneCommon
+ed6e921 Initial import of credits bar
+18fa2d2 Add InCall Settings
+03414c9 Initial Bringup of InCall Call Log modifications
+0e7b096 Bringup Favorites and CallMethodSpinner
+e9f88c4 Initial Bringup of Ambient and InCall for M
+
+   * packages/apps/ExactCalculator/
+a804631 ExactCalculator: Remove override of Calculator package
+
+   * packages/apps/Messaging/
+49f0c07 Add 'ims-common' build dependency
+
+   * packages/apps/PhoneCommon/
+cf732b7 Move VoLTE changes to PhoneCommon
+ade2cdf Add new method for getting hinttext
+5bbda91 Use subscription check
+b36eab1 Only clear dialpad on success
+7823a59 InCall: add low credit warnings
+18a593c Fix equals and hashcode override
+64949d3 Remove resources instance saved in CallMethodInfo
+89e5527 [1/2]Contacts : handle soft logged out state
+27e78ce Prioritize credits over subscriptions.
+a7c8e41 Contacts Card : fixed install nudge
+f55b2d2 Fix FC on devices without AmbientCore
+4a49180 [1/2] MultiSIM: Call using specified SIM
+f8e338e Use BrandIcon instead of BadgeIcon
+5176f88 Add preference to track wifi call events
+df5cb68 (1/2) Contacts: fixed auth state handling
+ee5263f Add comments for the expected drawable attributes
+e32e50e Add back badgeicon after refactor
+8d0e05b Add sign_in_credit_banner_text
+fbada9d (1/2) Contacts: refactor
+86b7461 InCall: check class of creditWarn value
+70b3f14 Decouple getAllCallMethods from refreshing
+503b9dc [1/2] fix spinner/hint issues
+0cd7e34 [2/2] update credit colors
+30dc785 Fix crash with null mimetype
+a1aefab InCall: move CreditBarHelper to src-ambient
+95562ec Move Credits Bar to Helper class
+e920421 Reintroduce dynamic refresh
+846ec78 Helper methods for our t9 searches
+5531533 Fix Subscription button text
+5675262 Remove everchanging items
+02d4b70 Create easy method to just grab enabled plugins
+f0aa770 Fix emergency call crash
+7c94eb8 Use new subscription format
+ec3dbfa Fix call method spinner width and selection area
+96733b9 Add Login intent for credits bar
+57e3b00 setOverflowMenuButton custom button placement
+fc97e72 InCall: Port Authentication and CallCredit Listeners
+7f660d9 Various CallMethodInfo tweaks
+969c8f4 InCall: clean up logs and add ImageUtils
+22fef9c CallMethodHelper/Info: Add icon and mimetype
+3d48977 Incorporate namespace changes for PluginStatus
+a6049e6 Bring CallMethod items here
+c5f5b11 Bringup credits and other minor things
+77d3091 Call Method Spinner Bringup
+
+   * packages/apps/SetupWizard/
+763af12 SetupWizard: Wait for data connection
+
+   * packages/providers/ContactsProvider/
+b3bdb84 Switch to ambientsdk
+
+   * packages/providers/WeatherProvider/
+7b88139 Update provider to accommodate changes in weather contract
+
+   * prebuilts/cmsdk/
+0306f90 prebuilts/cmsdk: Update for latest SNAPSHOT release.
+
+====================
+     04-08-2016
+====================
+
+
+   * build/
+9c5f691 build: add cmts config to global build
+
+   * frameworks/base/
+d1fb0c5 Fix for reboot due to Volume State not updated in callback
+5b2289c Fix typo in RankingHelper.
+87d091b SettingsProvider: fix build for volume adjust sound to be overlayed
+9319abc SettingsProvider: Allow default volume adjust sound to be overlayed.
+39d177d BatteryBar [1/2]
+5058b45 Add IME Switcher icon back into the statusbar
+5f85e2a FWB: App picker navbar button (1/2)
+9742f94 fwb: SystemUI: Fix missing navbar icons
+4877315 SystemUI: more SlimDim performance boosts
+71bc677 Revert "SystemUI : Fix navbar dpad key visibility"
+311cc28 SystemUI: SlimDim performance boost
+bbec18a Frameworks: Lockscreen blur fix & tweak
+
+   * frameworks/opt/telephony/
+bb97f65 telephony: Improve compatibility for older DSDS stacks
+
+   * packages/apps/Contacts/
+da1af0b Contacts: fixed ConcurrentModificationException
+f17e2d0 Fix: update ambiguous placeCall method
+82bc10e Contacts Card: nudge subtitle adjustment
+f2a6c4d Contacts: show InCall plugin tab FAB in soft logged out state
+b5073fd Contacts: added stats settings check
+53a12b4 Contacts: metrics
+b0b05c8 Contacts : ViewPager RTL fix
+6452c8e [2/2]Contacts: handle soft logged out state
+33306c4 Contacts: fixed contacts filter exception
+a32f6a3 Contacts Card: fixed merged contacts with multiple plugin accounts
+dbdb27d Contacts Card: fix nudges
+64e5ffe Contacts: add plugin status change receiver
+4bfb173 Adapt to the API changes in contact blocking classes
+00120c2 (2/2) Contacts: fixed auth state handling and account handle
+4f95d89 Contacts Card: fixed plugin call log
+e73c017 Contacts: added fix for parcelable
+42fed27 Fix build breakage in QuickContactActivity
+a7f0f11 Contacts: incall plugin implementation
+
+   * packages/apps/ContactsCommon/
+fca7d21 Automatic translation import
+90b9d42 Automatic translation import
+3ac79f5 Contacts : fix RTL ViewPager offset on configuration change
+
+   * packages/apps/InCallUI/
+34ff8b9 Port call transfer feature from DialerNext to AOSP Dialer
+
+   * packages/apps/ROMControl/
+f6ccaea ROMControl: Add Batterybar [2/2]
+
+   * packages/apps/Settings/
+e691d0c Fix NPE when rotating "Saved networks" screen
+ebbab2b Add explanation for customizing apps
+93008c1 Settings: use ActivityManager method for requesting bug report
+0876f87 Settings: Disable and hide refresh button on power usage detail.
+
+   * packages/apps/Trebuchet/
+b607527 Trebuchet: add gello to hotseat
+
+   * packages/providers/ContactsProvider/
+132b7de Contacts: automatic merge count metrics
+e2b52e9 Switch to ambientsdk-internal
+2cb7161 Bump targetSdkVersion to 23
+f29be69 Get mimetype for strequestns
+d77430b AmbientSDK: set new target SDK to 22
+2de130b Fix query if no username exists in path
+d6942db ContactsProvider: Join raw_contacts and data on the proper ID
+22eeaf5 (1/2) Call Lookup: Update call log handler to query usernames
+b25f375 [1/3] Show incall plugin contacts in favorites
+48f6d92 Update addresBookIndexer when removing dupes
+f987131 New uri path for removing duplicate callable contacts
+58956e1 CallLog: change plugin to package
+3e6a328 CallLog: initial adding of new plugin columns
+01c7baf Query skype mime type when getting CALLABLE contacts
+
+   * system/bt/
+881f723 Merge branch 'LA.BF.1.1.3_rb1.12' of git://codeaurora.org/platform/system/bt into cm-13.0
+
+   * vendor/cmsdk/
+e2ec846 Add API to cancel an active weather request
+aa79f8d CMSDK: App picker navbar button (2/2)
+
+====================
+     04-07-2016
+====================
+
+
+   * build/
+168dc39 qcom: Allow usage of default QC HAL paths
+1a57be2 Preventing default locale from being overridden because of buildinfo.sh
+5e7382a Merge tag 'android-6.0.1_r24' into HEAD
+
+   * device/qcom/common/
+eed780b qcom: power: Allow devices to write their own platform specific bits
+
+   * external/chromium-webview/
+1850004 Google Webview 50.0.2661.66 (arm+arm64)
+
+   * external/mksh/
+29be6cd external/mksh - change ro.aokp.device to ro.emotion.device
+
+   * frameworks/av/
+c76fa92 audio: Send effect session notifications after startOutput success
+bc33365 Merge tag 'android-6.0.1_r24' into HEAD
+
+   * frameworks/base/
+20ca16e Fix derp
+935abd0 Heads Up Snooze  2/2
+703d264 Avoid unregistering client while stopping LE Scan
+47435fc Bluetooth: Clear Gatt Services when discovery initiated by stack
+4d46685 DEBUG: Turn off some debugging we don't need.
+46bc526 Bring scrolling back to a sane level
+e7b2171 aapt: i hate if (true) statements
+1adbc5b aapt: silence these warnings
+037e10a Forward Port: Smoother Upload and Download Animation
+6c480ce Turn off debugging
+8ee5a57 aapt: silence density flag warnings
+95e7ec2 lowered animations duration
+a9ec53c Force Heads up in all applications [1/2] also make heads up blacklist,whitelist,dnd multiuser friendly
+aa03f82 Frameworks_base: add dt2w on doze [2/2]
+b982105 Custom ambient display settings (1/2) *This is a rehash of parts of slims and parts of omni's ambient display mods *Added my own little twist on some of the things *Moved all options into a seperate ambient display fragment
+aca1e3a Revert "Fw_base - Slim doze options [2/2]"
+d8922d6 com.android.cts.appsecurity.AdoptableHostTest may trigger below dead lock in system_server in the board with external adoptable storage as below stack:
+65f6b19 Automatic translation import
+2808b16 Merge tag 'android-6.0.1_r24' into HEAD
+
+   * frameworks/opt/telephony/
+b98bc96 Volte: set volte feature enable in ImsManager when Volte service is updated
+0c95763 telephony: Only set prompt enabled if available subscriptions > 1.
+
+   * kernel/samsung/trlte/
+a3e1c1a pipe: iovec: Fix memory corruption when retrying atomic copy as non-atomic
+83851f5 Update deadline-iosched.c
+6a126e7 Update cpufreq_conservativex.c
+9f01d35 Revert "CPU hotplug: Provide lockless versions of callback registration functions"
+9b94db9 squash commit
+660c2d8 block: add iosched
+30ebb04 cpufreq: add governors
+c7a7f96 Revert " logger: Add sysfs interface to Enable / Disable Android Logger"
+c9fa19f Revert "logger: fix sysfs node print"
+1b994a1 android: binder: use GPF_HIGHUSER flag since binder is designed for userspace
+78ee407 CPU hotplug: Provide lockless versions of callback registration functions
+a7250f5 binfmt_elf.c: use get_random_int() to fix entropy depleting (Jeff Liu )
+4d0b259 fs: sync: Asynchronous Fsync from HTC
+00fa956 msm: mdss: properly handle panel on and off
+b9d847f TouchBoost: Fix GCC5 Compile
+33e36bc cpufreq: use caf interactive governor
+64381b1 msm: mdss: Adding lcd notifier
+8281f18 msm: Add MSM Hotplug driver
+3150154 cpufreq: add zzmoove governor
+5d5d94c logger: fix sysfs node print
+692f113 arch: sec_bsp: silence annoying messages
+5828c49 ramfs: switch to cfq
+336de99 cpufreq: add bluactive and interactive_pro
+1adc7f0 cpufreq: convert "index" to corresponding variable
+c3421f1 cpufreq: Introduce new relation for freq selection Introduce CPUFREQ_RELATION_C for frequency selection. It selects the frequency with the minimum euclidean distance to target. In case of equal distance between 2 frequencies, it will select the greater freq.
+b05cc78 block: row: Fix crash when adding a new field in bio struct
+db14aed Optimize copy_page for modern ARM platforms
+975535d arm/kernel/irq.c: remove irq affinity warnings
+91fd87e zram: LZ4 as default compressor
+5644ce9 arm: add support for LZ4-compressed kernel
+d45fa28 lz4: add overrun checks to lz4_uncompress_unknownoutputsize()
+f40d9fb lz4: fix another possible overrun
+d9c5c85 lz4: ensure length does not wrap
+5f2aa38 Apply CFLAGS, -Os to decompress.o to improve decompress performance during boot-up process
+893b7ab lz4: fix compression/decompression signedness mismatch
+8ffdbfe lib/lz4: correct the LZ4 license
+44f98a2 lib: add lz4 compressor module
+adaf01b lib: add support for LZ4-compressed kernel
+c436e71 decompressor: add LZ4 decompressor module
+0a2c783 cpufreq: interactive: add input_boost_freq
+39ac8682 input: touchboost: conservative samples every 10ms, no point in limiting input_time to update its value in 50ms intervals
+190a98d input: add generic touch event listener
+26c993c zswap: disabled it by default
+d3c9122 zswap: runtime enable/disable
+d2e9768 zram: default to 4 devices, with 4 compression streams
+efd93b4 mm/zswap: avoid unnecessary page scanning
+bebebab mm/zswap.c: get swapper address_space by using macro
+c700277 Fixed compiler error after zram and zsmalloc ported from linux 3.15 mainline
+0c7759e ZSALLOC: ported zsmalloc.h to our kernel
+f9a3fae zram backporting: remove iterator
+858f035 zram: fix incorrect stat with failed_reads
+b218719 zram: replace global tb_lock with fine grain lock
+eb85eb0 zram: use size_t instead of u16
+4d19861 zram: remove unused SECTOR_SIZE define
+f8765ea zram: rename struct `table' to `zram_table_entry'
+bccc692 zram: avoid lockdep splat by revalidate_disk
+f1074ef zram: revalidate disk after capacity change
+4342c48 zram: correct offset usage in zram_bio_discard
+98366b2 zram: support REQ_DISCARD
+05b13e9 zram/zsmalloc backporting: undo Convert bio_for_each_segment() to bvec_iter
+9a8f044 zsmalloc: add copyright
+ea628c4  zsmalloc: move it under mm
+e43f259 zsmalloc: add more comment
+befc5c2 zsmalloc: add Kconfig for enabling page table method
+87d8e6c zsmalloc: Fix "map_vm_area" undefined reference errors.
+221bc9c zram: use scnprintf() in attrs show() methods
+ef8d252 zram: propagate error to user
+27aec00 zram: return error-valued pointer from zcomp_create()
+575aaf4 zram: move comp allocation out of init_lock
+e9f299d zram: add lz4 algorithm backend
+b78a372 zram: make compression algorithm selection possible
+bce02e2 zram: add set_max_streams knob
+6202638 zram: add multi stream functionality
+8acabdc zram: document failed_reads, failed_writes stats
+493a7ae zram: factor out single stream compression
+3c06a75 zram: use zcomp compressing backends
+6be2007 zram: introduce compressing backend abstraction
+7737379 zram: delete zram_init_device()
+edd910d zram: move zram size warning to documentation
+fc3a606 zram: drop not used table `count' member
+065cb83 zram: report failed read and write stats
+0e25b16 zram: remove zram stats code duplication
+a96f85c zram: use atomic64_t for all zram stats
+ebc449a zram: remove good and bad compress stats
+3a9b0a5 zram: do not pass rw argument to __zram_make_request()
+6252677 zram: drop `init_done' struct zram member
+411a324 zram: avoid null access when fail to alloc meta
+33a51bd zram: remove zram->lock in read path and change it with mutex
+e3b5693 zram: remove workqueue for freeing removed pending slot
+9370531 zram: introduce zram->tb_lock
+4080bcc zram: use atomic operation for stat
+ee519f6 zram: remove unnecessary free
+9434019 zram: delay pending free request in read path
+764c406 zram: fix race between reset and flushing pending work
+99fb5fa zram: add copyright
+2ccc029 zram: remove old private    * comment
+a50cdf0 zram: promote zram from staging
+7a8c323 Staging: zram: Fix memory leak by refcount mismatch
+e5fa20d Staging: zram: Fix access of NULL pointer
+e01602d Staging: zram: Fix variable dereferenced before check
+d86374c clock-krait-8974: fix cpu voltage table
+c52c20c Revert "msm_adreno_tz: be aware of suspended state"
+262655b Force Fast Charge v1.2
+2b290eb Makefile: add ccache
+e96888e wake gestures: make it easy for Kernel Adiutor
+f31915b Wake_Gestures: use system_wq instead of dedicated, avoid resource waste
+df0e99a Wake_Gestures: Fix S2S Right
+6ae3de2 Wake_Gestures: Updates 1.- fts_ts: attempt to use existing LOWPOWER to work with DT2W 2.- fts_ts: don't wait for irq events to be handled 3.- fts_ts: remove wakeup procedure for i2c device 4.- fts_ts: retry i2c commands if it fails at first 5.- fts_ts: fix cases when dt2w_switch is 0
+1b3cbed Wake_Gestures: New feactures: 1.- Add haptic feedback 2.- Proximity Sensor Detect
+e7b2dc5 power: update flag, and save time of last suspend/resume
+2751ad7 DT2S: added option to change the screen size
+c2f5aec DT2S: Make it work
+d459404 Wake gesutures: Sweep2wake, Sweep2sleep, DoubleTap2Wake and DoubleTap2Sleep
+f7b2278 Display hooks for Power Suspend
+42f72ff mach-msm: DEFAULT_REDUCTION_PERCENTAGE 65
+81240f9 devfreq: msm_adreno_tz.c: Fix a typo
+3244024 adreno_idler: fix typos :)
+cb6e1fd adreno_idler: fix-up some comments
+018c634 msm_adreno_tz: fix-up tz_suspend
+f2e788b msm_adreno_tz: be aware of suspended state
+bc4c36b msm: adreno.c: Fix a typo
+9a4357d adreno_idler: fix-up type definitions
+1dddfd4 adreno_idler: remove frequency bump
+3d35ba7 adreno_idler: switch to count based instead of time based
+df8fddc Introduce Adreno idler for devfreq-based Adreno devices
+ddbcd2b msm_adreno_tz: be aware of suspended state
+0d8f12d PM: devfreq: Fix show available freqs
+fdbc774 apq8084-gpu: Reduce frequency on boot 300 MHz => 266 MHz
+ee23f53 apq8084-gpu: Added GPU overclocking to 800MHz, underclocking to 166MHz
+ebb922c msm: kgsl: show current power level since 8974 uses duplicate frequencies in its table, it's not possible to tell which of the duplicates is actually in use
+b483761 apq8084-gpu: Added GPU overclocking to 700MHz, underclocking to 200MHz and fix Bus Scale Settings
+da815ed mmzone: Fix ntfs not compiling as a module issue Thanks to andip71
+2796a72 tick: don't update idle time if cpu offline
+e1cc611 mdss: silence annoying kmsg
+70c5ff1 msm: mdss: fix merge
+cb80641 msm: mdss: kcal: Only apply updates on index 0
+0098c22 msm: mdss: kcal: Use PCC for negative display mode
+541da6a msm: mdss: KCAL: Send a pp display commit when changes are made
+7beb169 msm: mdss: KCAL: Do not read from picture adjustment registers
+4e0bf8b msm: mdss: KCAL: Read values from MDP registers wherever possible
+559e475 msm: mdss: KCAL: Apply default values on boot
+afb52b8 msm: mdss: KCAL: Queue changes when panel is powered off
+e2413d2 msm: mdss: KCAL: Remove MODULE_DESCRIPTION
+cb65525 msm: mdss: KCAL: Update Kconfig description
+8523013 msm: mdss: KCAL: Update according to linux guidelines and checkpatch.pl
+c5e15d5 msm: mdss: KCAL: Check panel power state before applying values
+17f7d1b msm: mdss: KCAL: Allow kcal_enable to control all post-processing features
+f9b44b8 msm: mdss: Keep KCAL within its own source file
+644b4af msm: mdss: Remove deprecated __dev* markings
+909d5b0 msm: mdss: Add pa_v2 support to KCAL
+b4054f2 msm: mdss: Replace PGC implementation with PCC for KCAL
+73f98b8 msm: mdss: Add KCAL support for post processing control [v2]
+22feb97 Sysfs interface for Gentle_Fair_Sleepers [neobuddy89]
+15e2179 Added LED Control & Fading Control
+5c4357f leds: fix spelling error in the notification sysfs Thanks to LoungeKatt
+a171382 Add Led control [Twistedumbrella & Ktoonsez]
+5e9f640 PM: devfreq: Use high priority workqueue It does not make sense to run kgsl on high and devfreq on regular priority.
+2720a34 cpufreq: cpu-boost: we can hit a small performance loss by not queuing input works less than 150ms apart when our default input work duration is only 40ms, so use that 40ms as a magic value instead of the 150ms minimum interval.
+a44aa24 msm: Fix high load average from uninterruptible waits  * The load average on all MSMs is currently hovering at around 14    due to uninterruptible waits in various places.  * Convert these waits to interruptible waits to bring the load    back down to zero at idle.
+3273fd1 cpufreq: cpu-boost: don't boost migrations with load below the threshold Even if we don't use load_based_syncs (there seems to be a bug that make min_freq stuck at random frequencies) we can prevent this feature to boost the target cpu if the task load is below the migration threshold. We might save some mA down the road with this.
+30940a4 include: linux: add Sysfs_helpers: Allow negative values
+49d3698 Makefile: fix intelli-thermal compilation errors
+6c5b7df intelli_thermal v3.0: initial coding for Linux 3.10 Qualcomm kernels
+0b0f7b2 Voltage Control: generic voltage control for DTS based kernels
+9b416ae wcd9xxx: Fix NCP fclk level enable/disable sequence
+8939a75 asoc: wcd9xxx: Improve headset detection Change the plug detection timeout to 2sec.
+8567705 sound/fauxsound: Updates
+5da297b sound/soc/codecs: add TOMTOM_A_CDC_RX8
+5cedd93 Sound Control: 3.6
+1122b4d sound/soc/codecs: add sound_control_locked
+452ebf5 sound/soc/codecs: fix speaker gain and mic gain for the Note 4
+b7fcd70 sound/soc/codecs: Faux Sound control for WCD9330 TomTom codec driver
+a3c81b3 ASoC: wcd9xxx: Avoid micbias glitches during audio playback During audio playback over headset, micbias output is switched to vddio and it's parameters are programmed so that it will do button polling with a voltage equal to vddio (1.8v). It is observed that during this polling interval there is a drop in micbias voltage which would cause issues with button press. Avoid this voltage drop by disabling mbhc micbias when vddio switch is enabled.
+5f86826 ASoC: wcd9xxx: Changes for High performance mode
+fc64914 cpufreq: ondemand: disable cpu-boost when switched to ondemand * ondemand and cpu-boost don't play nice together
+c502c8f cpufreq: cpu-boost: allow enable/disable via sysfs
+c5ad5ff drivers: mmc: sysfs interface to Enable / Disable CRC
+2d3e1c1 system_rev: fix type mismatch derps by Samsung
+74d6bb4  logger: Add sysfs interface to Enable / Disable Android Logger
+51c9c1d kgsl_pwrscale: fix simple_ondemand GPU Governor Crash
+635b36f Simple GPU Algorithm: Initial coding for devfreq based Adreno Drivers
+59059d1 qdsp6v2: Stereo Call Recording Support
+c595db1b kernel/power/powersuspend: cumulative update to version 1.5
+0c1066b kernel/power/powersuspend: LCD screen on/off hooks (Yank555.lu)
+5b44c7f kernel/power/powersuspend: default to userspace for now
+8f97e24 kernel/power/powersuspend: add back userpace control w/ default kernel control
+094ceac kernel/power/powersuspend: remove userspace dependency from powersuspend
+1d366ce powersuspend: fix logci derps :p
+a9dd29a powersuspend: new PM kernel driver for Android w/o early_suspend
+7fedf3d Remove + & dirty [@Pafcholini]
+c72875f drivers:misc: remove remove unnecessary obj
+f1d008a cpuset: Make cpusets restore on hotplug
+45064b6 cpuset: Add allow_attach hook for cpusets on android.
+fa90ab8 Enable CPUSETS/MSM_AVTIMER
+9132ccd Fix MSM_AVTIMER breakage
+083848b trlte:  remove unused jpn/chnduos dts files
+77a9cd3 video: mdss: Color temperature interface using PCC
+1f1fcf9 trlte: HACK: work around for KK bootloaders not reporting the panel name
+076cce7 tools/include: use stdint types for user-space byteshift headers
+e07c50f ASoC: msm: qdsp6v2: Add FLAC in compress offload path
+fd6c8a4 Enable pstore/ramoops dump for kernel panics.
+2e6eb6b trlte: Disable samsung MTP
+37808b0 Make the smart cover thing work.  This was originally by Roman Birg <roman@cyngn.com> by way of Slayher for another device.
+04d674a tspdrv: Move vibrator sysfs node
+112a0c9 tspdrv: add userspace vibration strength control (1/2)
+d93b556 trlte: cypress-touchkey: Add key disabler.
+9f1a943 trlte: Tell the world we need dual_dsi
+29b29da trlte: Change syntax for darwin.
+9329beb [PATCH 5/5] pstore: selinux: add security in-core xattr support for pstore and debugfs
+9cf599f defconfig: update
+0be7488 include: add compiler-gcc5
+5226288 ramdisk: update
+a13a85c Fix compilation Linaro Toolchain 5.1.2 Stable
+da97d69 ramfs: add ramdisk + tools
+e3cbb8c Drop DPB9 (MM) Source Code
+57c4ab961 Drop COK2 Source Code
+d77afd2 Drop POK1 Source
+
+   * packages/apps/DeskClock/
+fe60606 DeskClock : Move default action for flip and shake to overlay
+07d1432 Automatic translation import
+
+   * packages/apps/InCallUI/
+6b69e7c Automatic translation import
+
+   * packages/apps/ROMControl/
+a369fa0 ROMControl: Add MDNIE-Tuner * Credits: gekkehenkie11
+
+   * packages/apps/Settings/
+1741fae Fix derp
+c259ba5 AmbientSettings: update MetricsLogger
+af4aeab Heads Up Snooze 1/2
+5d52ce0 Fix build
+6423d42 Force Heads up in all applications [2/2]
+c46b639 Settings: add dt2w on doze [1/2]
+ae51ff7 Custom Ambient display options (2/2)
+43f6334 Revert "Settings - Slim doze options [1/2]"
+a3aafdc Automatic translation import
+
+   * packages/inputmethods/LatinIME/
+fb719d5 Automatic translation import
+
+   * packages/services/Telephony/
+25eee7f Automatic translation import
+2987018 Merge tag 'android-6.0.1_r24' into HEAD
+
+   * platform_manifest/
+2bed3dd Revert "Track TWRP recovery"
+386b6e1 Track all Aokp's repos and clean manifest
+b87196f android-6.0.1_r22 -> android-6.0.1_r24
+470081e cm: Fork a few    *s to bring in JDK8 fixes
+
+   * system/core/
+95c4d27 Merge tag 'android-6.0.1_r24' into HEAD
+
+   * vendor/cmsdk/
+37077a0 Reset timer when a new weather service provider is selected
+2284c9c cmsdk: Actually return the system property in Build.
+6c508e1 Automatic translation import
+d6d14fc cmsdk: Improve data usage strings
+
+   * vendor/emotion/
+db45edf build-emotion: add --force-sync option
+26121a6 vendor: Emotion r4
+3d80a35 vendor: update supersu to v2.71
+d6a0959 cm: sepolicy: allow platform apps to execute render scripts
+
+====================
+     04-06-2016
+====================
+
+
+   * bootable/recovery/
+50ff158 recovery: Add wipe system partition option
+d6e1fbb Merge tag 'android-6.0.1_r24' into HEAD
+
+   * device/samsung/qcom-common/
+fc0b187 Automatic translation import
+
+   * device/samsung/trlte-common/
+be5f3e0 trlte-common: Fix ambient display
+
+   * external/bouncycastle/
+b757c43 Merge tag 'android-6.0.1_r24' into HEAD
+
+   * external/dhcpcd/
+32d46ba Merge tag 'android-6.0.1_r24' into HEAD
+
+   * external/libavc/
+f8aa842 Merge tag 'android-6.0.1_r24' into HEAD
+
+   * external/skia/
+e57e323 Merge tag 'android-6.0.1_r24' into HEAD
+
+   * external/stagefright-plugins/
+9948eb3 stagefright-plugin: Allow playback video with negative timestamp
+a6cec7d Revert "stagefright-plugins: Fix timestamp calculation"
+
+   * frameworks/base/
+2e0db70 Lockscreen : Fix bottom area visibility
+72e05d3 SystemUI: show visualizer in shade-locked view
+7a4de6b NotificationPanelView: Fix derp
+
+   * frameworks/minikin/
+c62368f Merge tag 'android-6.0.1_r24' into HEAD
+
+   * frameworks/native/
+31d9ccc Merge tag 'android-6.0.1_r24' into HEAD
+
+   * frameworks/opt/net/ims/
+3e691ae Volte: add volte feature system property and api's.
+
+   * frameworks/opt/net/wifi/
+182efea Merge tag 'android-6.0.1_r24' into HEAD
+
+   * hardware/qcom/audio-caf/msm8974/
+624f14f hal: allow compress voip on raw output streams
+eba00b7 hal: APQ8084 uses AUDIO_PARAMETER_KEY_BT_SCO_WB for bluetooth wideband
+
+   * hardware/qcom/audio-caf/msm8996/
+6e235c3 post proc : volume listener : fix effect release crash
+
+   * hardware/qcom/fm/
+2cf28de Automatic translation import
+
+   * hardware/samsung/
+5905f06 Automatic translation import
+
+   * libcore/
+67f458c Merge tag 'android-6.0.1_r24' into HEAD
+
+   * packages/apps/BasicSmsReceiver/
+5bd4af8 Automatic translation import
+
+   * packages/apps/Bluetooth/
+5958468 Automatic translation import
+
+   * packages/apps/BluetoothExt/
+dd6edd3 Automatic translation import
+
+   * packages/apps/Browser/
+f14d057 Automatic translation import
+
+   * packages/apps/CMFileManager/
+7099374 Automatic translation import
+
+   * packages/apps/Calendar/
+c366862 Automatic translation import
+
+   * packages/apps/Camera2/
+cd8e14f Automatic translation import
+
+   * packages/apps/CellBroadcastReceiver/
+e39ccdc Automatic translation import
+
+   * packages/apps/CertInstaller/
+46a805c Automatic translation import
+0a00348 Merge tag 'android-6.0.1_r24' into HEAD
+
+   * packages/apps/Contacts/
+1e2ad01 Automatic translation import
+
+   * packages/apps/Dialer/
+a245d57 Automatic translation import
+
+   * packages/apps/Eleven/
+33f2164 Automatic translation import
+
+   * packages/apps/Email/
+f1e5876 Automatic translation import
+
+   * packages/apps/ExactCalculator/
+ab32d57 Automatic translation import
+
+   * packages/apps/Exchange/
+0ad3058 Automatic translation import
+
+   * packages/apps/FMRadio/
+010e4d8 Automatic translation import
+
+   * packages/apps/Gallery2/
+fbd7d43 Automatic translation import
+
+   * packages/apps/HTMLViewer/
+d57f92b Automatic translation import
+
+   * packages/apps/KeyChain/
+4cd86c4 Automatic translation import
+
+   * packages/apps/LockClock/
+ff6a3f0 Automatic translation import
+
+   * packages/apps/ManagedProvisioning/
+af97d44 Automatic translation import
+
+   * packages/apps/Messaging/
+446181c Automatic translation import
+f06df53 Play an audible notification on receiving a class zero message. Changes ported from http://review.cyanogenmod.org/#/c/125457/
+b46d807 added enabledNotifyWapMMSC flag to mms_config.xml
+56aafc2 Added new feature SMS Validity Period
+
+   * packages/apps/Nfc/
+307de80 Automatic translation import
+
+   * packages/apps/PackageInstaller/
+b8f97a6 Automatic translation import
+
+   * packages/apps/PhoneCommon/
+bdac5aa Automatic translation import
+
+   * packages/apps/Profiles/
+7f9e053 Automatic translation import
+
+   * packages/apps/ROMControl/
+fb1ac68 ROMControl: add doze toogle
+
+   * packages/apps/SetupWizard/
+ac93a67 Automatic translation import
+
+   * packages/apps/Snap/
+b7fd125 Automatic translation import
+
+   * packages/apps/SoundRecorder/
+bd001c3 Automatic translation import
+
+   * packages/apps/Stk/
+d54b751 Automatic translation import
+
+   * packages/apps/Tag/
+803ff4d Automatic translation import
+
+   * packages/apps/Terminal/
+994aade Automatic translation import
+
+   * packages/apps/ThemeChooser/
+90d1914 Automatic translation import
+
+   * packages/apps/Trebuchet/
+9c0781a Automatic translation import
+
+   * packages/apps/TvSettings/
+5224612 Automatic translation import
+
+   * packages/apps/UnifiedEmail/
+56f6eb2 Automatic translation import
+15f55c2 Merge tag 'android-6.0.1_r24' into HEAD
+
+   * packages/providers/BookmarkProvider/
+d28f43d Automatic translation import
+
+   * packages/providers/CalendarProvider/
+b582f8f Automatic translation import
+
+   * packages/providers/CallLogProvider/
+06ae943 Automatic translation import
+
+   * packages/providers/ContactsProvider/
+edec4c1 Automatic translation import
+
+   * packages/providers/DownloadProvider/
+504b247 Automatic translation import
+4414650 Merge tag 'android-6.0.1_r24' into HEAD
+
+   * packages/providers/MediaProvider/
+8b6ddac Automatic translation import
+
+   * packages/providers/TelephonyProvider/
+a83ba96 Automatic translation import
+
+   * packages/providers/ThemesProvider/
+89e9807 Automatic translation import
+
+   * packages/providers/UserDictionaryProvider/
+59f774b Automatic translation import
+
+   * packages/providers/WeatherProvider/
+64fda03 Automatic translation import
+
+   * packages/screensavers/Basic/
+64dd84e Automatic translation import
+
+   * packages/screensavers/PhotoTable/
+250e7ae Automatic translation import
+
+   * packages/services/LiveLockScreenService/
+cf4bde6 Automatic translation import
+
+   * packages/services/Telecomm/
+6b09a50 Automatic translation import
+47090c4 Merge tag 'android-6.0.1_r24' into HEAD
+
+   * packages/wallpapers/Basic/
+eb270e8 Automatic translation import
+
+   * packages/wallpapers/LivePicker/
+83966e6 Automatic translation import
+
+   * packages/wallpapers/MagicSmoke/
+5766087 Automatic translation import
+
+   * packages/wallpapers/PhotoPhase/
+288dfb4 Automatic translation import
+
+   * system/bt/
+c64071a Merge tag 'android-6.0.1_r24' into HEAD
+b029b6e Bluetooth: Allow REMOVE_EAGER_THREADS to be unset
+
+====================
+     04-05-2016
+====================
+
+
+   * device/samsung/trlte-common/
+df90a28 trlte-common: use CAF Power HAL instead of CM
+
+   * external/openssh/
+3c974ed _PATH_SSH_PROGRAM should point to ssh not sftp - this fixes scp
+
+   * external/wpa_supplicant_8/
+c3e08a5 eap: Don't force reassociation when getting the identity and handshakes are in progress
+
+   * frameworks/base/
+11ca11c Revert "Fix headsup notification setting (peeking) resetting on reboot"
+b1c428e audio: Don't play sound effects if stream is muted
+f07b240 Revert "Only window position changed, update window crop."
+8dd6b7e Fix Lockscreen leak
+f0151fc SysUI/LLS: Slide panel out when collapse called
+
+   * frameworks/opt/net/wifi/
+b3d44b3 EAP: Make the state-machine MSIM-aware
+e857544 eap-sim: Unbreak the standard non-proxied flow for multi-challenge requests
+
+   * packages/apps/FMRadio/
+cfebddb Fix incomplete app termination
+
+   * packages/apps/Settings/
+293f330 DevelopmentSettings: Synchronize USB connection data state
+17b4d0d Settings: Use correct LOW_POWER_MODE_TRIGGER default
+eb4e238 Settings: fix profiles nw selection with 1 sim in MSIM DUT
+c9c3e87 Fix InstantiationException when rotating Notification access settings
+1ac6801 Title is different after tapping "Memory used by apps"
+2ce1e64 Settings: Expose battery history chart color
+5a6c09b AppOps: Don't show option to restrict network usage for platform signed apps
+7c4c228 Improve cellular data strings
+661c9dc Development Settings: Add Doze toggle Add a toggle to control config_enableAutoPowerModes on the go.
+
+   * system/extras/
+95085be f2fs_utils: Update for f2fs-tools 1.6.1
+
+====================
+     04-04-2016
+====================
+
+
+   * cts/
+a2df440 Merge "Disable android.permission2.cts.PermissionPolicyTest#testPlatformPermissionPolicyUnaltered" into marshmallow-cts-release
+b6fd024 Disable android.permission2.cts.PermissionPolicyTest#testPlatformPermissionPolicyUnaltered
+
+   * external/f2fs-tools/
+5ce21e3 f2fs-tools: android: release 1.6.1
+d4e3c1f f2fs-tools: release 1.6.1
+f209c5a fsck.f2fs: calculate orphan_blkaddr correctly
+a43b7e1 fsck.f2fs: refactor extent info verification flow
+1c8ee3b fsck.f2fs: check dirent position
+31365f7 mkfs.f2fs: set segment_count in super block correctly
+3cf98bd fsck.f2fs: check nat_entry->ino for all nodes
+95d6208 f2fs-tools: rebase struct f2fs_summary_block with upstream
+b966554 fsck.f2fs: fix incorrect block_addr of node/meta
+ec90e1f fsck.f2fs: calculate the total size correctly
+2165e06 fsck.f2fs: check valid values for dot dentries
+6802dff f2fs-tools: redefine MAX_SIT_BITMAP_SIZE
+65ad52c libf2fs: limit the total size up to 16T
+10bd289 fsck.f2fs: fix corrupted nat entry [0]
+d9a8e13 fsck.f2fs: remove corrupted nid entry from indirect/double-indirect node
+c541f04 fsck.f2fs: check /proc/mounts first to detect readonly
+e88571e fsck.f2fs: show encrypted filenames matched with kernel
+9362475 fsck.f2fs: check ino of an inode
+1f1a81f fsck.f2fs: check ino of an used nat entry
+f94c606 f2fs-tools: fix endianness of on-disk check_sum in summary_footer
+6bcd4d1 fsck.f2fs: avoid fix ssa in some case
+5353147 mkfs.f2fs: reset dnode with zeros
+12a3257 fsck.f2fs: nullify raw_super pointer
+
+   * external/guava/
+99b0ee6 Backport Java 8 compile time break workaround.
+
+   * frameworks/av/
+b3594d9 audio: Update anchor time only when sink start is successful
+5004b77 audio: use offload standby delay for direct pcm
+bc2b79e audio: allow standby for direct track
+
+   * frameworks/base/
+c8d79ec Fix CPU boosting derp
+9f70a0d FWBase : Port & Improve CPU boosting Hooks && Interface Credits to CM  * Boosts CPU using Power HAL for the given duration.  * Duration is given in microseconds.  * Power HAL must implement POWER_HINT_CPU_BOOST.  * Boost CPU to max during scrolling  * Boost CPU to max on activity start/resume  * Inspired by a patch from CodeAuora.
+efe2d5c Add system property to control config_enableAutoPowerModes
+7bbd081 Fix battery stats helper derp
+39a9822 Revert Fw_base - Add 3Minit battery mod
+9c5ce9a Revert "Fw_base - Statusbar: Gracefully adapt 3Minit Battery hook for AOSP"
+b7a10d9 Revert "optimize wallpaper load,avoid show black wallpaper."
+09090f8 SystemUI Tuner: Fix back button not working in StatusBarBLacklistFragment
+9a97912 fw: Respect new cmsdk sdk class directory.
+34f573b Framework changes for resetting data usage statistics
+0f59fae NetworkManagement: Add ability to restrict app WiFi background data access
+9fc355e SystemUI: ensure volume record exists before showing notification
+386ee43 MountService: ensure VolumeRecord with UUID exists before modifying
+1055106 Implement left swipe on lockscreen
+358c363 [SQUASHED]NavBar: Add Some More Buttons[1/2]
+7e187a8 Navigationbar: Add just one more button
+4fcc691 FWB: Add notification toggle button to navbar (1/2)
+
+   * packages/apps/Bluetooth/
+3fac0d3 Merge AU_LINUX_ANDROID_LA.BF.1.1.3_RB1.06.00.01.181.012 on remote branch
+
+   * packages/apps/ROMControl/
+cc0bacb ROMControl: Clean-up Actionbar
+
+   * packages/apps/Settings/
+37e7d5e Fix: don't use runSuCommand when it ain't needed, for selinux changes
+c4f3e03 Avoid running setenforce if it ain't needed
+c1055c7 Settings: Fix cannot search paired BT device issue.
+b094d9b Fix ApplicationsState.Session memory leak in settings app
+d619f99 Settings app Data Usage UI enhancements
+66888ce LLS: Add config for showing LLS settings at top
+
+   * packages/apps/Snap/
+31a10f9 Fix view index tracking.
+
+   * packages/services/LiveLockScreenService/
+49c2d16 Only observe current user's settings changes
+
+   * system/bt/
+343625d Merge AU_LINUX_ANDROID_LA.BF.1.1.3_RB1.06.00.01.181.012 on remote branch
+
+   * vendor/cmsdk/
+fd88b24 cmsdk: Introduce Fig, api level 6.
+089561b cmsdk: Add release notes for api level 5.
+0afcbad cmsdk: Add test coverage for parceling LiveLockScreenInfo
+9deb5d2 cmsdk: Add test coverage for LiveLockScreenInfo.Builder
+38ada4a cmsdk: Move sdk classes under new sdk directory.
+e6b8780 Added READ_DATAUSAGE and WRITE_DATAUSAGE permissions
+0099468 Initial checkin for DataUsageContract
+5eb6d2b Added ACTION_DATA_USAGE Intent to directly invoke Settings->DataUsage
+6bc2358 Revert "cmsdk: Fix cm system api stub generation."
+7d9dc43 cmsdk: Unhide the Concierge.
+3a08267 CmSdk : Swipe offsets and show lockscreen
+94ab405 cmsdk: Minor weather provider string updates
+620c0d4 cmsdk: [SQUASHED]NavBar: Add Some More Buttons[2/2]
+40ca09b CMSDK: Add notification toggle button to navbar (2/2)
+
+   * vendor/emotion/
+4b5bf79 cm: Actually have checkapi-cm match against prior release.
+301ecf1 cm: Prepare for api level 6.
+
+====================
+     04-03-2016
+====================
+
+
+   * packages/apps/Messaging/
+8831d2c messaging: bring back accent color
+
+   * packages/apps/Snap/
+222c665 Properly respect navigation bar size when laying out menus.
+ba9f88b snap: rearrange top view icons
+
+====================
+     04-02-2016
+====================
+
+
+   * cts/
+29e5042 Merge "DO NOT MERGE Change Wifi check to warning" into marshmallow-cts-release
+a3eda50 DO NOT MERGE Change Wifi check to warning
+
+   * device/samsung/trlte-common/
+833019a trlte-common: delete config_show4GForLTE * We delete this in overlay/frameworks/base/packages/SystemUI/res/values/config.xml because we don't need it :)
+
+   * external/stagefright-plugins/
+a54c041 stagefright-plugins: Fix timestamp calculation
+
+   * packages/apps/ROMControl/
+c1a1d70 ROMControl: Show 4G instead of LTE switch [3/3]
+
+   * packages/apps/Settings/
+08ec162 Move these helpers over to the frameworks [2/2] * See frameworks commit for the why...
+
+   * packages/apps/SoundRecorder/
+e8816a2 SoundRecorder: record in background
+
+====================
+     04-01-2016
+====================
+
+
+   * build/
+37ccc64 envsetup: Always look up JAVA_HOME path
+
+   * cts/
+1b22c76 Merge "Revert "Removed test from knownfailures"" into marshmallow-cts-release
+7c40fe3 Revert "Removed test from knownfailures"
+
+   * device/samsung/trltespr/
+7439add trltespr: Emotify
+
+   * external/doclava/
+6aba40a Workaround for breaking change in OpenJDK 8 javadoc
+
+   * external/vogar/
+bfff1db Fix OpenJDK 8 / dx issue
+
+   * frameworks/av/
+8690d36 drm: unused argument warning messages
+d27a768 libcommon_time_client: unused argument warning messages
+1071981 AudioMixer: disable chatty logcat spill
+d6118c0 Don't print both current and new URIs by default
+3b2f710 MediaPlayer: use mLock to prevent racing condition.
+fc7dab7 Use uint32_t for NAL offset and size
+
+   * frameworks/base/
+e18b68c Set carrier label on keyguard to empty string if isWifiOnly device
+a0abd23 Move these helpers over to the frameworks [1/2] These will eventually be used by other mods such as the selinux switch.
+aa47e3d Show 4G instead of LTE switch [1/3]
+45a09f4 Configurable dashboard columns [2/2]
+80877f6 LLS: Use window attachment callbacks
+6a14cf5 NotificationPanelView: Add missing CmLockPatternUtils deleted by this commit 4da099d8d32f31b730e68e94b1ae08d88490c179
+ffab493 When wifi ssid is empty, return WifiSsid.NONE
+d788e4a Remove dead code
+7ba40b1 FWB: QS header transparency (1/2)
+1c51ac5 base: header image tweaks
+
+   * frameworks/opt/telephony/
+94e97b9 Use registerForAvailable when device is encrypted only for RIL version >= 9
+7d15b19 telephony: Workaround default sms sub id not being set.
+
+   * packages/apps/Messaging/
+bc9e661 msim: Fix broken assumptions around the meaning of subId/slotId/selfId
+
+   * packages/apps/ROMControl/
+a6ad81c Add missing imports, fix build
+bb37593 ROMControl: QS header transparency (2/2)
+7ab315a ROMControl: QS shade transparency (2/2)
+
+   * packages/apps/Settings/
+a43adda Configurable dashboard columns [1/2]
+d531dfe Add Weather Content Provider [2/5]
+de91c33 Settings: add marquee to Device administrators screen
+
+   * packages/providers/WeatherProvider/
+6b7d5d8 Add Weather Content Provider [1/5]
+
+   * packages/services/Telephony/
+ca4fbdf Show 4G instead of LTE switch [2/3]
+
+   * platform_manifest/
+c17cb38 Add WeatherProvider
+
+   * system/vold/
+1f36abf vold: skip first disk change when converting MBR to GPT
+
+   * vendor/cmsdk/
+9e3c6fe cmsdk: Add test coverage for parceling of ThemeChangeRequests.
+9d87f2c cmsdk: Add test coverage for ThemeChangeRequestBuilder and object.
+65f4684 cmsdk: Change parameter type of unregisterProcessingListener.
+8c00ef5 cmsdk: Add preliminary ThemeManager test coverage.
+2a43464 cmsdk: Fix cm system api stub generation.
+2f3bc25 cmsdk: Create Concierge parcel handler concept.
+381182e Add Weather Content Provider [4/5]
+90f2e27 CMSettings: add event live lock component key
+c357be1 Add callbacks for window attachment
+3b5c1bf LLS: Don't build LlsInfo when defComponent is empty
+
+   * vendor/emotion/
+70e943b Add Weather Content Provider [3/5]
+3c20390 Fix typo
+d2ed0f7 cm: Add further verbose messaging for api breaking changes.
+
+   * vendor/samsung/
+18e1793 Added files via upload
+9a83500 lib: remove libqcci_legacy
+5f72b4f trltespr: update
 
 ====================
      03-31-2016
